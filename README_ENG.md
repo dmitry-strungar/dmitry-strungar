@@ -57,6 +57,7 @@ https://github.com/dmitry-strungar/about-me
 **Task Management** - `Atlassian Jira`   
 **Analytics** - `Cohort Analysis` `Retention` `Funnels` `A/B Testing` `P-Value Testing` `Data Mart` `ETL` `DAX`   
 **Tools** - `MS Excel` `Power Query`    
+**AI tools** - `ChatGPT` `DeepSeek`
 
 ---
 
@@ -64,7 +65,8 @@ https://github.com/dmitry-strungar/about-me
 
 Data Analyst with a portfolio of nine projects in product analytics, ETL, and BI visualization.  
 I specialize in collecting, processing, and analyzing data using SQL and Python, building ETL pipelines, automating reporting, and creating dashboards.  
-I've worked with key metrics (LTV, CAC, retention, conversion), conducted A/B testing, cohort analysis, researched user behavior, and formulated hypotheses for product optimization. 
+I've worked with key metrics (LTV, CAC, retention, conversion), conducted A/B testing, cohort analysis, researched user behavior, and formulated hypotheses for product optimization.  
+I use AI tools to automate routine tasks: generating code drafts and queries, optimizing DAX, Python, and SQL queries, formulating and testing hypotheses, and preparing structured analytical conclusions.  
 
 ---
 
