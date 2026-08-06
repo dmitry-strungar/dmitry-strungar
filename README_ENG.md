@@ -2,7 +2,8 @@
 
 Welcome to my portfolio!
 
-Here you'll find my projects in SQL, Power BI, Tableau, ClickHouse, Python, and Airflow - focused on business metrics, interactive dashboards, ETL pipelines, and solving real-world analytical challenges.
+Here you'll find my projects in SQL, Power BI, Tableau, ClickHouse, Python, and Airflow - focused on business metrics, interactive dashboards, ETL pipelines, and solving real-world analytical challenges.  
+To speed up development and improve the quality of analysis, I actively use AI tools in code generation, hypothesis testing, and drawing conclusions.  
 
 My resume is also in this repository.
 
