@@ -80,4 +80,6 @@ Data Analyst с портфолио из 9 проектов в области п�
 
 Email: dmitry.strungar@gmail.com  
 
-Telegram: https://t.me/dmitry_strungar
+Telegram: https://t.me/dmitry_strungar  
+
+HH Сетка: https://setka.ru/users/019d426a-e8c1-7683-846f-bb2597d25080
